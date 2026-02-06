@@ -5,21 +5,8 @@ export default function save( { attributes } ) {
 
 	return (
 		<div { ...useBlockProps.save() }>
-			<div className="tm-container">
-				<div className="tm-content">
-					<RichText.Content
-						tagName="h4"
-						className="tm-name"
-						value={ name }
-					/>
-					<div className="tm-divider"></div>
-					<RichText.Content
-						tagName="p"
-						className="tm-bio"
-						value={ bio }
-					/>
-				</div>
-			</div>
+			<RichText.Content tagName="h4" value={ name } />
+			<RichText.Content tagName="p" value={ bio } />
 		</div>
 	);
 }

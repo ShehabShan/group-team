@@ -16,8 +16,9 @@ export default function Edit( { attributes, setAttributes } ) {
 			<RichText
 				tagName="h4"
 				placeholder={ __( 'Full Name', 'team-member' ) }
-				value={ name }
 				onChange={ ( value ) => onChangeName( value ) }
+				value={ name }
+				allowedFormats={ [] }
 			/>
 
 			<RichText
@@ -26,8 +27,9 @@ export default function Edit( { attributes, setAttributes } ) {
 					'Write a short, engaging bio here…',
 					'team-member'
 				) }
-				value={ bio }
 				onChange={ ( value ) => onChangeBio( value ) }
+				value={ bio }
+				allowedFormats={ [] }
 			/>
 		</div>
 	);

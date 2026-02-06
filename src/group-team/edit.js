@@ -15,7 +15,11 @@ export default function Edit( { attributes, setAttributes } ) {
 	};
 
 	return (
-		<div { ...useBlockProps() }>
+		<div
+			{ ...useBlockProps( {
+				className: `has-${ columns }-columns`,
+			} ) }
+		>
 			<InspectorControls>
 				<PanelBody title={ __( 'Grid Settings', 'group-team' ) }>
 					<RangeControl
@@ -29,17 +33,14 @@ export default function Edit( { attributes, setAttributes } ) {
 				</PanelBody>
 			</InspectorControls>
 
-			<div className={ `team-member-grid ` }>
-				<InnerBlocks
-					className={ `has-${ columns }-columns` }
-					allowedBlocks={ [ 'create-block/team-member' ] }
-					template={ [
-						[ 'create-block/team-member' ],
-						[ 'create-block/team-member' ],
-						[ 'create-block/team-member' ],
-					] }
-				/>
-			</div>
+			<InnerBlocks
+				allowedBlocks={ [ 'create-block/team-member' ] }
+				template={ [
+					[ 'create-block/team-member' ],
+					[ 'create-block/team-member' ],
+					[ 'create-block/team-member' ],
+				] }
+			/>
 		</div>
 	);
 }

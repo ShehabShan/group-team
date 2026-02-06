@@ -1,0 +1,1 @@
+{"version":3,"file":"group-team/view.js","mappings":";;;;AAAA;AACAA,OAAO,CAACC,GAAG,CAAE,mDAAoD,CAAC;AAClE,8B","sources":["webpack://group-team/./src/group-team/view.js"],"sourcesContent":["/* eslint-disable no-console */\nconsole.log( 'Hello World! (from create-block-group-team block)' );\n/* eslint-enable no-console */\n"],"names":["console","log"],"sourceRoot":""}
