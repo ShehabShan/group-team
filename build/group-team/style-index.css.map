@@ -1,0 +1,1 @@
+{"version":3,"file":"group-team/style-index.css","mappings":";;;AAAA;EACC;AACD,C","sources":["webpack://group-team/./src/group-team/style.scss"],"sourcesContent":[".wp-block-create-block-group-team {\n\tborder: 1px dotted rgb(206, 31, 31);\n}\n"],"names":[],"sourceRoot":""}
